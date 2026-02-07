@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Website</title>
+</head>
+<body>
+  <h1>Simple Website</h1>
+  <p id="msg">Loading...</p>
+  <script>
+    const el = document.getElementById('msg');
+    el.textContent = 'Hello from embedded JS — ' + new Date().toLocaleString();
+    console.log('Simple website loaded');
+  </script>
+</body>
+</html>
